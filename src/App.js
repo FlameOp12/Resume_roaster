@@ -183,7 +183,7 @@ function App() {
           fontSize: "0.85rem",
         }}
       >
-        Developed by <strong>Shaswat Shourya</strong> • Serving roast, not toast
+        Developed by <strong>Satyam Kumar</strong> • Serving roast, not toast
       </footer>
 
       {showModal && roast && (
